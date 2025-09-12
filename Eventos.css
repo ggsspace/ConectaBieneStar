@@ -1,0 +1,267 @@
+/* eventos.css - Estilos específicos para la página de eventos */
+
+/* Estructura principal */
+.main-content {
+    padding: 2rem 0;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* Feed de eventos */
+.events-feed h2 {
+    color: rgb(47, 91, 122);
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid rgba(29, 57, 82, 0.3);
+}
+
+.event-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(29, 57, 82, 0.1);
+}
+
+.event-header h3 {
+    color: rgb(29, 57, 82);
+    font-size: 1.4rem;
+    margin-right: 1rem;
+}
+
+.event-date {
+    background-color: rgba(29, 57, 82, 0.1);
+    color: rgb(47, 91, 122);
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+}
+
+.event-content p {
+    color: rgb(47, 91, 122);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.event-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.event-location, .event-capacity {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgb(84, 133, 152);
+    font-size: 0.9rem;
+}
+
+.event-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.event-actions button {
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #1d3952;
+    color: rgb(181, 205, 214);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0a171a;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: #1d3952;
+    border: 2px solid #1d3952;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(29, 57, 82, 0.1);
+}
+
+/* Sidebar de eventos */
+.events-sidebar {
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    align-self: start;
+}
+
+.events-sidebar h3 {
+    color: rgb(47, 91, 122);
+    font-size: 1.4rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid rgba(29, 57, 82, 0.2);
+}
+
+.featured-event {
+    background-color: rgba(236, 239, 241, 0.7);
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.featured-event h4 {
+    color: rgb(29, 57, 82);
+    margin-bottom: 0.5rem;
+}
+
+.featured-event p {
+    color: rgb(84, 133, 152);
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+}
+
+.featured-event button {
+    width: 100%;
+}
+
+/* Calendario */
+.calendar-preview {
+    margin-bottom: 1.5rem;
+}
+
+.mini-calendar {
+    background-color: rgba(236, 239, 241, 0.7);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.calendar-header {
+    background-color: #1d3952;
+    color: white;
+    text-align: center;
+    padding: 0.5rem;
+    font-weight: bold;
+}
+
+.calendar-days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.2rem;
+    padding: 0.5rem;
+}
+
+.day {
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.8rem;
+    color: rgb(47, 91, 122);
+    padding: 0.3rem;
+}
+
+.date {
+    text-align: center;
+    padding: 0.4rem;
+    font-size: 0.85rem;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.date:hover {
+    background-color: rgba(29, 57, 82, 0.1);
+}
+
+.event-day {
+    background-color: #1d3952;
+    color: white;
+    font-weight: bold;
+}
+
+/* Categorías */
+.event-categories ul {
+    list-style: none;
+}
+
+.event-categories li {
+    margin-bottom: 0.6rem;
+}
+
+.event-categories a {
+    color: rgb(47, 91, 122);
+    text-decoration: none;
+    display: block;
+    padding: 0.5rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.event-categories a:hover {
+    background-color: rgba(29, 57, 82, 0.1);
+    color: #0a171a;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+    
+    .events-sidebar {
+        order: -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .event-header {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+    
+    .event-date {
+        align-self: flex-start;
+    }
+    
+    .event-actions {
+        flex-direction: column;
+    }
+    
+    .calendar-days {
+        gap: 0.1rem;
+    }
+    
+    .date, .day {
+        padding: 0.2rem;
+        font-size: 0.75rem;
+    }
+}
